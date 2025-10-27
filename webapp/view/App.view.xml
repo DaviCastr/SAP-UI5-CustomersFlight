@@ -1,0 +1,20 @@
+<mvc:View
+    controllerName="apps.dflc.customersflight.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    height="100%"
+>
+    <App
+        id="app"
+        busy="{appView>/busy}"
+        busyIndicatorDelay="{appView>/delay}"
+    >
+        <f:FlexibleColumnLayout
+            id="layout"
+            layout="{appView>/layout}"
+            backgroundDesign="Translucent"
+        />
+    </App>
+</mvc:View>

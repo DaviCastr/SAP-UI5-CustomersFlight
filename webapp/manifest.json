@@ -1,0 +1,151 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "apps.dflc.customersflight",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.19.1",
+      "toolsId": "60e09ad1-e010-43f8-b18f-ee05c2b7740c"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/here/goes/your/serviceurl/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "4.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.141.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "apps.dflc.customersflight.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {
+          "operationMode": "Server",
+          "autoExpandSelect": true,
+          "earlyRequests": true
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.f.routing.Router",
+        "controlAggregation": "beginColumnPages",
+        "controlId": "layout",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "apps.dflc.customersflight.view",
+        "async": true,
+        "viewPath": "apps.dflc.customersflight.view",
+        "bypassed": {
+          "target": [
+            "TargetNotFound"
+          ]
+        }
+      },
+      "routes": [
+        {
+          "name": "RouteOverview",
+          "pattern": ":?query:",
+          "target": [
+            "TargetOverview"
+          ]
+        },
+        {
+          "name": "RouteCustomerDetail",
+          "pattern": "CustomerDetail({customerId})",
+          "target": [
+            "TargetOverview",
+            "TargetCustomerDetail"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetOverview": {
+          "id": "Overview",
+          "name": "Overview",
+          "viewLevel": 1
+        },
+        "TargetCustomerDetail": {
+          "id": "TargetCustomerDetail",
+          "name": "Detail",
+          "viewLevel": 1,
+          "controlAggregation": "midColumnPages"
+        },
+        
+        "TargetNotFoundDetail": {
+          "id": "TargetNotFoundDetail",
+          "name": "NotFound",
+          "transition": "show",
+          "controlAggregation": "midColumnPages"
+        },
+
+        "TargetNotFound": {
+          "id": "TargetNotFound",
+          "name": "NotFound",
+          "transition": "show"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "apps.dflc.customersflight.view.App",
+      "type": "XML",
+      "id": "app",
+      "async": true
+    }
+  }
+}

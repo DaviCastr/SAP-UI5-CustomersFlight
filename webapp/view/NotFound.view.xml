@@ -1,0 +1,44 @@
+<mvc:View
+    controllerName="apps.dflc.customersflight.controller.NotFound"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:l="sap.ui.layout"
+    xmlns="sap.m"
+    height="100%"
+>
+    <!-- <MessagePage id="_IDGenMessagePage"
+    title="{i18n>notFoundPageTitle}"
+    text="{i18n>notFoundPageText}">
+
+</MessagePage> -->
+    <l:ResponsiveSplitter id="_IDGenResponsiveSplitter1">
+        <l:PaneContainer
+            id="_IDGenPaneContainer"
+            orientation="Vertical"
+        >
+            <l:SplitPane id="_IDGenSplitPane">
+                <l:layoutData>
+                    <l:SplitterLayoutData
+                        id="_IDGenSplitterLayoutData"
+                        size="70%"
+                    />
+                </l:layoutData>
+                <IllustratedMessage
+                    id="_IDGenIllustratedMessage"
+                    enableVerticalResponsiveness="true"
+                    illustrationType="sapIllus-NoData"
+                >
+                    <additionalContent>
+                        <Button
+                            id="_IDGenButton1"
+                            text="{i18n>navToOverviewLinkText}"
+                            press=".onNavToOverview"
+                        />
+                    </additionalContent>
+                </IllustratedMessage>
+            </l:SplitPane>
+            <!-- <l:SplitPane id="_IDGenSplitPane1">
+                <VBox id="_IDGenVBox" />
+            </l:SplitPane> -->
+        </l:PaneContainer>
+    </l:ResponsiveSplitter>
+</mvc:View>

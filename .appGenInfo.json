@@ -1,0 +1,24 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Oct 23 2025 21:57:22 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "File",
+    "metadataFilename": "metadata.xml",
+    "serviceUrl": "/here/goes/your/serviceurl/",
+    "appName": "customersflight",
+    "appTitle": "Customers Flight",
+    "appDescription": "Customers Flight",
+    "appNamespace": "apps.dflc",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.141.3",
+    "enableCodeAssist": true,
+    "enableEslint": true,
+    "enableTypeScript": true,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.1",
+    "template": "Basic V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

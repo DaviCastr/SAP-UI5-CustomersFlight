@@ -1,0 +1,58 @@
+<mvc:View
+    controllerName="apps.dflc.customersflight.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Page
+        id="detail"
+        title="{i18n>detailPageTitle}"
+        showNavButton="true"
+        navButtonPress=".onNavBack"
+    >
+        <content>
+            <ObjectHeader id="_IDGenObjectHeader1"
+                responsive="true"
+                fullScreenOptimized="true"
+                title="{Form} {CustomerName}"
+            >
+                <attributes>
+                    <ObjectAttribute id="_IDGenObjectAttribute"
+                        title="{i18n>customerNumberTitle}"
+                        text="{CustomerNumber}"
+                    />
+                    <ObjectAttribute id="_IDGenObjectAttribute1"
+                        title="{i18n>streetTitle}"
+                        text="{Street}"
+                    />
+                    <ObjectAttribute id="_IDGenObjectAttribute2"
+                        title="{i18n>postcodeTitle}"
+                        text="{PostCode}"
+                    />
+                    <ObjectAttribute id="_IDGenObjectAttribute3"
+                        title="{i18n>cityTitle}"
+                        text="{City}"
+                    />
+                    <ObjectAttribute id="_IDGenObjectAttribute4"
+                        title="{i18n>countryTitle}"
+                        text="{Country}"
+                    />
+                    <ObjectAttribute id="_IDGenObjectAttribute5"
+                        title="{i18n>emailTitle}"
+                        text="{Email}"
+                    />
+                    <ObjectAttribute id="_IDGenObjectAttribute6"
+                        title="{i18n>phoneTitle}"
+                        text="{Telephone}"
+                    />
+                    <ObjectAttribute id="_IDGenObjectAttribute7"
+                        title="{i18n>discountTitle}"
+                        text="{ path: 'Discount',
+                                                          type: 'sap.ui.model.type.Float',
+                                                          formatOptions: {minFractionDigits: 2, maxFractionDigits: 2}
+                                                         } %"
+                    />
+                </attributes>
+            </ObjectHeader>
+        </content>
+    </Page>
+</mvc:View>
